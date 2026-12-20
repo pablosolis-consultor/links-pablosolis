@@ -152,7 +152,17 @@
     .social-grid{gap:8px}
     .social{padding:12px 6px; font-size:11.5px}
   }
-</style>
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
 </head>
 <body>
 <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
