@@ -162,7 +162,12 @@
         scroll-behavior: auto !important;
       }
     }
-  </style>
+  
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: 3px;
+  }
+</style>
   <style>
 
   .network-footer{background:#0b2942;color:#fff;padding:42px 0;margin:0}
